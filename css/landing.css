@@ -1,0 +1,245 @@
+/* ==============================================================
+   LANDING SCREEN
+   ============================================================== */
+#landing-screen {
+  justify-content: center;
+  align-items: center;
+  padding: var(--space-xl);
+  background: linear-gradient(135deg, #3d2b1f 0%, #4a3728 50%, #2c2416 100%);
+  color: #ecf0f1;
+  text-align: center;
+}
+
+.landing-container {
+  max-width: 600px;
+  width: 100%;
+}
+
+.game-title {
+  font-family: var(--font-display);
+  font-size: var(--font-size-xxl);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  margin-bottom: var(--space-xs);
+  color: #ffffff;
+}
+
+.game-subtitle-large {
+  font-size: var(--font-size-sm);
+  letter-spacing: 0.6em;
+  text-transform: uppercase;
+  color: #c8bda8;
+  margin-bottom: var(--space-xl);
+  font-weight: 400;
+}
+
+.landing-description {
+  margin-bottom: var(--space-xl);
+  line-height: 1.8;
+}
+
+.landing-description p {
+  margin-bottom: var(--space-sm);
+  font-size: var(--font-size-md);
+  color: #c8bda8;
+}
+
+.landing-description strong {
+  color: #ffffff;
+}
+
+.landing-description em {
+  color: var(--color-accent);
+  font-style: italic;
+}
+
+/* Selectors */
+.selector-group {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 var(--space-md) var(--space-lg);
+}
+
+.selector-label {
+  font-size: var(--font-size-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-text-light);
+  margin-bottom: var(--space-xs);
+}
+
+.selector {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--border-radius);
+  padding: var(--space-sm) var(--space-md);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  transition: border-color var(--transition-fast);
+}
+
+.selector:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.selector option {
+  background: #3d2b1f;
+  color: #ffffff;
+}
+
+/* Begin Button */
+.btn-primary {
+  display: inline-block;
+  background: var(--color-accent);
+  color: #ffffff;
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  padding: var(--space-md) var(--space-xxl);
+  border-radius: var(--border-radius);
+  transition: background var(--transition-fast), transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+  letter-spacing: 0.02em;
+  margin-top: var(--space-lg);
+}
+
+.btn-primary:hover {
+  background: var(--color-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(139, 105, 20, 0.35);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.btn-primary:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+/* ==============================================================
+   DARK-MODE TOGGLE (in header)
+   ============================================================== */
+.dark-mode-toggle {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--font-size-md);
+  cursor: pointer;
+  line-height: 1;
+  transition: background var(--transition-fast), border-color var(--transition-fast);
+}
+
+.dark-mode-toggle:hover {
+  background: var(--color-border-light);
+}
+
+.dark-mode-toggle:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Manual dark-mode class (toggled via JS) */
+body.dark-mode {
+  --color-bg: #1c1914;
+  --color-surface: #262119;
+  --color-surface-alt: #302a20;
+  --color-text: #e8e0d4;
+  --color-text-muted: #a89a88;
+  --color-text-light: #7d7166;
+  --color-border: #3d352a;
+  --color-border-light: #4a4035;
+  --color-judiciary-bg: rgba(107, 91, 149, 0.15);
+  --color-executive-bg: rgba(160, 80, 63, 0.15);
+  --color-legislature-bg: rgba(90, 125, 86, 0.15);
+  --color-correct-bg: rgba(74, 124, 89, 0.15);
+  --color-partial-bg: rgba(184, 134, 11, 0.15);
+  --color-incorrect-bg: rgba(166, 61, 47, 0.15);
+  --color-accent: #c9a84c;
+  --color-accent-hover: #a88b3a;
+  --app-background-texture:
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(200, 189, 168, 0.02) 2px, rgba(200, 189, 168, 0.02) 4px),
+    radial-gradient(ellipse at center, transparent 40%, rgba(0, 0, 0, 0.15) 100%);
+  --feedback-panel-texture:
+    linear-gradient(180deg, rgba(38, 33, 25, 0.97) 0%, rgba(28, 25, 20, 0.95) 100%),
+    radial-gradient(circle at top left, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0) 34%);
+  --feedback-panel-border: rgba(200, 189, 168, 0.08);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode #landing-screen {
+  background: linear-gradient(135deg, #1c1914 0%, #262119 50%, #1a1510 100%);
+}
+
+body.dark-mode .modal-overlay {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+body.dark-mode .professor-note,
+body.dark-mode .feedback-collapsible.professor-note {
+  background: rgba(107, 91, 149, 0.1);
+  border-color: rgba(107, 91, 149, 0.3);
+}
+
+body.dark-mode .other-side,
+body.dark-mode .feedback-collapsible.other-side {
+  background: rgba(184, 134, 11, 0.1);
+  border-color: rgba(184, 134, 11, 0.3);
+}
+
+body.dark-mode .analytical-lens-badge {
+  background: rgba(107, 91, 149, 0.15);
+  border-color: rgba(107, 91, 149, 0.3);
+}
+
+body.dark-mode .selector {
+  background: rgba(200, 189, 168, 0.05);
+  border-color: rgba(200, 189, 168, 0.15);
+}
+
+body.dark-mode .selector option {
+  background: #262119;
+}
+
+body.dark-mode .results-table thead {
+  background: #3d352a;
+}
+
+body.dark-mode .results-table tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+body.dark-mode .choice-review-row.review-correct {
+  background: rgba(74, 124, 89, 0.1);
+}
+body.dark-mode .choice-review-row.review-partial {
+  background: rgba(184, 134, 11, 0.1);
+}
+body.dark-mode .choice-review-row.review-incorrect {
+  background: rgba(166, 61, 47, 0.1);
+}
+
+body.dark-mode .dark-mode-toggle {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+body.dark-mode .segmented-progress .seg {
+  background: var(--color-border);
+}
+
+body.dark-mode .end-results-card {
+  background: var(--color-surface);
+}
+
+body.dark-mode .grade-ring {
+  box-shadow: var(--shadow-lg), 0 0 40px rgba(201, 168, 76, 0.15);
+}
+
